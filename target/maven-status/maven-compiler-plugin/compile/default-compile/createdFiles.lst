@@ -1,7 +1,12 @@
-com\example\industrymanagementsystem\util\JwtUtil.class
-com\example\industrymanagementsystem\entity\User$Role.class
 com\example\industrymanagementsystem\IndustryManagementSystemApplication.class
+com\example\industrymanagementsystem\service\impl\CustomUserDetailsService.class
+com\example\industrymanagementsystem\controller\UserController.class
+com\example\industrymanagementsystem\util\JwtUtil.class
+com\example\industrymanagementsystem\service\impl\UserServiceImpl.class
+com\example\industrymanagementsystem\mapper\UserMapper.class
+com\example\industrymanagementsystem\service\UserService.class
+com\example\industrymanagementsystem\common\Result$ResultBuilder.class
 com\example\industrymanagementsystem\config\SecurityConfig.class
-com\example\industrymanagementsystem\repository\UserRepository.class
+com\example\industrymanagementsystem\common\Result.class
 com\example\industrymanagementsystem\entity\User.class
 com\example\industrymanagementsystem\entity\User$UserBuilder.class

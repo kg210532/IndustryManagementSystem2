@@ -1,6 +1,7 @@
 package com.example.industrymanagementsystem.entity;
 
-import jakarta.persistence.*;
+import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -8,51 +9,31 @@ import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
 
-@Entity
-@Table(name = "users")
 @Data
+@Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Builder
+@TableName("users")
 public class User {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @TableId
     private Long id;
 
-    @Column(unique = true, nullable = false)
     private String username;
 
-    @Column(nullable = false)
     private String password;
 
-    @Column(unique = true)
     private String email;
 
-    @Enumerated(EnumType.STRING)
-    private Role role;
+    private String role;
 
-    @Column(nullable = false)
-    @Builder.Default
-    private Boolean enabled = true;
+    private Boolean enabled;
 
-    @Column(nullable = false)
-    @Builder.Default
-    private Boolean accountNonExpired = true;
+    private Boolean accountNonExpired;
 
-    @Column(nullable = false)
-    @Builder.Default
-    private Boolean accountNonLocked = true;
+    private Boolean accountNonLocked;
 
-    @Column(nullable = false)
-    @Builder.Default
-    private Boolean credentialsNonExpired = true;
+    private Boolean credentialsNonExpired;
 
-    @Column(nullable = false)
-    @Builder.Default
-    private LocalDateTime createdAt = LocalDateTime.now();
-
-    public enum Role {
-        USER, ADMIN
-    }
+    private LocalDateTime createdAt;
 }

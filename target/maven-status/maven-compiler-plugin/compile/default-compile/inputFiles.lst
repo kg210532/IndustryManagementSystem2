@@ -1,5 +1,10 @@
 e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\IndustryManagementSystemApplication.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\controller\UserController.java
 e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\entity\User.java
 e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\config\SecurityConfig.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\service\UserService.java
 e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\util\JwtUtil.java
-e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\repository\UserRepository.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\common\Result.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\mapper\UserMapper.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\service\impl\UserServiceImpl.java
+e:\IndustryManagementSystem2\src\main\java\com\example\industrymanagementsystem\service\impl\CustomUserDetailsService.java
