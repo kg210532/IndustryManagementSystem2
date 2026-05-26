@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/industry_management?useSSL=false&serverTimezone=UTC&characterEncoding=utf-8
+    username: root
+    password: udjh7:812-1q
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+jwt:
+  secret: MySecretKeyForJWTTokenGeneration2024MySecretKeyForJWTTokenGeneration
+  expiration: 86400000
