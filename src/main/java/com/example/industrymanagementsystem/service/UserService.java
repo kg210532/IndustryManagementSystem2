@@ -10,4 +10,5 @@ public interface UserService extends IService<User> {
     boolean existsByEmail(String email);
     User register(String username, String password, String email);
     User login(String username, String password);
+    String generateToken(String username);
 }
